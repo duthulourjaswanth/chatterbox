@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox), the **Speak** part of the "Claude See, Hear, Speak" set (with Claude Eyes and earshot). Chatterbox is a family of open-source text-to-speech models with voice cloning from a short sample. Turbo (350M) is a fast English model with tags like `[laugh]` and `[cough]`, Nano (110M) runs on a CPU, and Multilingual V3 covers 23+ languages. It's good for voiceovers, narration and voice agents. Install with `pip install chatterbox-tts` (Python 3.11). Note: Resemble AI retired the project in August 2026, so it's an MIT-licensed archive with no further updates. Only clone voices you have permission to use.
+
+---
+
 ![Chatterbox Multilingual Image](./Chatterbox-Multilingual.png)
 
 
